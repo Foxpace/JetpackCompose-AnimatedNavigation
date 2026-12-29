@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Animated navigation in Compose</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#275ABA"/>
+      <stop offset="1" stop-color="#542979"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="21" y="29" width="48" height="70" rx="8" opacity=".45"/>
+    <rect x="58" y="29" width="48" height="70" rx="8" fill="#483693"/>
+    <path d="M33 64h51M72 52l12 12-12 12" stroke="#91FAEF"/>
+  </g>
+</svg>
